@@ -1,0 +1,46 @@
+# Environment & secrets
+.env
+*.env
+!*.env.example
+*.key
+*.crt
+*.pem
+rclone.conf
+
+# Runtime state & logs
+*.log
+*.json.bak
+state.json
+watcher_status.json
+control.json
+force_queue.json
+archive.lock
+
+# Large media & dumps
+*.mp4
+*.webm
+*.mkv
+*.opus
+*.mp3
+*.tar.gz
+*.zip
+*.pdf
+site_dump/
+live/
+archive/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Wrangler
+node_modules/
+.wrangler/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

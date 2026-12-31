@@ -1,0 +1,29 @@
+{
+  "name": "samed-sync",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-22",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "samed-sync.your-domain.example",
+      "custom_domain": true
+    }
+  ],
+  "vars": {
+    "DRIVE_ROOT_FOLDER_ID": "YOUR_GOOGLE_DRIVE_FOLDER_ID"
+  },
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1,
+      "persist": true
+    }
+  }
+}
